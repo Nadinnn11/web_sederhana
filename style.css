@@ -1,0 +1,31 @@
+body {
+    background-color: rgba(184, 255, 255, 0.24);
+}
+
+.container.p-5 {
+  padding: 5px;
+  background-color: rgba(55, 69, 161, 0.299);
+  border-radius: 14px;
+  margin-bottom: 5px;
+}
+
+#keranjang-list {
+  list-style-type: none;
+  padding-left: 0;
+  margin-bottom: 3px; 
+}
+
+#keranjang-list li {
+  margin: bottom 1px;; 
+  padding: 2px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#total-harga {
+  font-weight: bold;
+  font-size: 20px;
+  margin-top: 5px;
+  text-align: right;
+}
