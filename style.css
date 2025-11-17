@@ -1,10 +1,10 @@
 body {
-    background-color: rgba(184, 255, 255, 0.24);
+  background-color: rgb(174, 217, 248);
 }
 
 .container.p-5 {
-  padding: 5px;
-  background-color: rgba(55, 69, 161, 0.299);
+  background-color: rgb(201, 232, 255);
+  padding-left: 5px;
   border-radius: 14px;
   margin-bottom: 5px;
 }
@@ -12,11 +12,11 @@ body {
 #keranjang-list {
   list-style-type: none;
   padding-left: 0;
-  margin-bottom: 3px; 
+  margin-bottom: 3px;
 }
 
 #keranjang-list li {
-  margin: bottom 1px;; 
+  margin-bottom:  1px;
   padding: 2px;
   display: flex;
   justify-content: space-between;

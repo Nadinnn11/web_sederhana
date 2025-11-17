@@ -47,10 +47,9 @@ keranjang.forEach((item, index) => {
   btnCancel.className = 'btn btn-sm btn-danger';
   btnCancel.onclick = () => {
       Swal.fire({
-      title: "Batalkan pemesanan paket?",
+      title: 'Apakah kamu yakin akan menghapus produk ini?',
       showDenyButton: true,
-      showCancelButton: true,
-      confirmButtonText: "ya",
+      confirmButtonText: 'Hapus',
       denyButtonText: `tidak`
     }).then((result) => {
     
@@ -79,7 +78,7 @@ document.querySelectorAll('.btn-add').forEach(btn => {
       Swal.fire ({
         icon: 'error',
         title: 'Oops...',
-        text: 'Paket ini sudah ada di keranjang!',
+        text: 'Produk yang kamu pilih sudah ada dalam keranjang!',
         footer: ''
       });
       return;
